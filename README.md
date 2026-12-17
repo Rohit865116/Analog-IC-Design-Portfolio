@@ -64,7 +64,7 @@ A fully differential folded-cascode amplifier designed for the EE 610 Analog IC 
 ## Author
 
 **Rohit Kumar**  
-EE 610 — Analog IC Design
+IIT Kanpur (MVLSI)
 
 ---
 
